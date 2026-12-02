@@ -1,0 +1,29 @@
+PORTFOLIO (étape 3 : les 6 pages du site)
+
+Pour voir le site : double-cliquez sur index.html (il s'ouvre dans le navigateur).
+Pour modifier : ouvrez ce dossier dans Visual Studio Code (Fichier > Ouvrir un dossier).
+
+Où modifier quoi
+- Textes, nom, menu, liens ........ js/data/site.js
+  (accueil, À propos, CV, contact : tout est dans ce fichier)
+- Projets (textes FR/EN, repères) . js/data/projects.js
+- Couleurs, polices, mise en page .. css/style.css (variables en haut du fichier)
+- Langue FR/EN .................... js/i18n.js
+- Éléments réutilisables .......... js/components.js
+- Pages ........................... js/pages.js
+- Menu et boutons FR/EN ........... js/layout.js
+- CV en PDF ....................... assets/cv/cv-fr.pdf et assets/cv/cv-en.pdf
+                                    (aperçu facultatif : assets/cv/apercu.jpg)
+- Images .......................... assets/images/ (portrait : portrait.jpg ;
+                                    projets : assets/images/<id-du-projet>/principale.jpg, etc.)
+
+Règles pour les fichiers de données : texte entre guillemets, virgule à la fin de
+chaque élément. En cas de page blanche : touche F12 dans le navigateur, onglet Console.
+
+Ajouter un projet : copier un objet dans js/data/projects.js, changer l'id et les textes,
+déposer les images dans assets/images/<id>/. Il apparaît tout seul dans la liste et
+obtient sa page (projet.html?id=<id>). Un texte qui commence par [ est un espace à compléter.
+
+Contact : remplacer les valeurs entre crochets ([adresse email], [numéro de téléphone],
+[lien LinkedIn]) dans js/data/site.js, section "contact". Une fois remplies, elles
+deviennent cliquables (mail, téléphone, LinkedIn).

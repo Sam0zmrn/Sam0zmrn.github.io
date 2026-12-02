@@ -1,0 +1,3 @@
+Déposez ici votre CV en PDF :
+cv-fr.pdf (version française) et cv-en.pdf (version anglaise).
+Facultatif : apercu.jpg (image affichée à côté du bouton de téléchargement).
