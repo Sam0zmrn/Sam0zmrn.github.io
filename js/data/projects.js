@@ -40,22 +40,22 @@ const PROJECTS = [
       {
         titre: { fr: "Contexte et problème", en: "Context and challenge" },
         texte: {
-          fr: "La paralysie du visage touche 3.5 millions de personnes par an et les ressources actuelles pour les soigners ne sont pas satisfaisantes. Dans ce contexte, le CAM aborde le problème de réanimation faciale grace aux DEAs. Le but du projet était de fabriquer des DEAs avec différets paramètres (biais mécaniques, tailles) chacun et de trouver la configuration la plus optimale pour la réanimation faciale.",
+          fr: "La paralysie du visage touche 3.5 millions de personnes par an et les ressources actuelles pour les soigner ne sont pas satisfaisantes. Dans ce contexte, le CAM aborde le problème de réanimation faciale grâce aux DEAs. Le but du projet était de fabriquer des DEAs avec différents paramètres (biais mécaniques, tailles) et de trouver la configuration la plus optimale pour la réanimation faciale.",
           en: "Facial paralysis affects 3.5 million people annually, and current treatment resources are inadequate. Against this backdrop, the CAM is addressing the challenge of facial reanimation using DEAs. The project’s objective was to fabricate DEAs with varying parameters (mechanical biasing, size) and to determine the optimal configuration for facial reanimation.",
         },
       },
       {
         titre: { fr: "Ma contribution", en: "My contribution" },
         texte: {
-          fr: "J'ai géré la fabrication en salle grise des actionneurs. J'ai ensuite réalisé en autonomie des tests paramétriques puis me suis occuper de l'analyse des résultats et leur interprétations. J'ai également mené des tests électriques pour comprendre et corriger des problèmes de connexion pouvant survenir.",
+          fr: "J'ai géré la fabrication en salle grise des actionneurs. J'ai ensuite réalisé en autonomie des tests paramétriques puis me suis occuper de l'analyse des résultats et leurs interprétations. J'ai également mené des tests électriques pour comprendre et corriger des problèmes de connexion pouvant survenir.",
           en: "I managed the fabrication of actuators in a cleanroom environment. I subsequently independently conducted parametric tests, followed by an analysis and interpretation of the results. I also performed electrical tests to identify and resolve potential connection issues.",
         },
       },
       {
         titre: { fr: "Méthodes et analyse", en: "Methods and analysis" },
         texte: {
-          fr: "J'ai participé au design et fabrication en salle grise avec des DEAS. Une fois fabriqués, j'ai effectué une caractérisations des DEAs construits avec différents paramètres. Tout au long du semestre différents matériels, équipement et logiciel ont été utilisés (masks, films applicator, centrifugeuse, four, power voltage supply, cablage, connexion, Matlab, Labview, Inkscape). Les données des tests ont été analysées avec Matlab pour identifier les configurations optimales, par comparaison quantitative des performances. Ce travail s'accompagnait de la rédaction d'un rapport scientifique et d'une présentation orale devant l'ensemble du laboratoire.",
-          en: "I participated in the design and fabrication of DEAs in a cleanroom environment. Once fabricated, I characterized the DEAs by evaluating various parameters. Throughout the semester, a range of materials, equipment, and software were utilized (masks, film applicators, a centrifuge, an oven, power supply units, wiring, connectors, Matlab, LabVIEW, and Inkscape). The test data were analyzed using Matlab to identify optimal configurations through a quantitative comparison of performance. This work was accompanied by the preparation of a scientific report and an oral presentation before the entire laboratory.",
+          fr: "J'ai participé au design et fabrication en salle grise avec des DEAS. Une fois fabriqués, j'ai effectué une caractérisation des DEAs construits avec différents paramètres. Tout au long du semestre différents matériels, équipements et logiciels ont été utilisés (masques, applicateur de films, centrifugeuse, transformateur électrique, câblage, connexion, Matlab, Labview, Inkscape). Les données des tests ont été analysées avec Matlab pour identifier les configurations optimales. Ce travail s'accompagnait de la rédaction d'un rapport scientifique et d'une présentation orale devant l'ensemble du laboratoire.",
+          en: "I participated in the design and fabrication of DEAs in a cleanroom environment. Once fabricated, I characterized the DEAs by evaluating various parameters. Throughout the semester, a range of materials, equipment, and software were utilized (masks, film applicators, a centrifuge, power supply units, wiring, connectors, Matlab, LabVIEW, and Inkscape). The test data were analyzed using Matlab to identify optimal configurations through a quantitative comparison of performance. This work was accompanied by the preparation of a scientific report and an oral presentation before the entire laboratory.",
         },
         images: [
           { src: "assets/images/cam/procede.png", legende: { fr: "Procédé de fabrication", en: "Fabrication process" } },
