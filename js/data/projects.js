@@ -123,7 +123,7 @@ const PROJECTS = [
       {
         titre: { fr: "Ma contribution", en: "My contribution" },
         texte: {
-          fr: "Au sein d'une équipe de 5 personnes, j'ai participé au choix de la problématique, à l'étude du marché et participé à la création de l'idée du produit. J'ai rédigé le cahier des charges, évaluer l'analyse de risques du produit. J'ai établi le diagramme de Gantt, réparti les rôles et participer à la gestion du budget. Enfin, j'ai contribué à la conception, à la construction et l'assemblage du prototype et participer à la réalisation des tests de validation du produit.",
+          fr: "Au sein d'une équipe de 5 personnes, j'ai participé au choix de la problématique, à l'étude du marché et ai participé à la création de l'idée du produit. J'ai rédigé le cahier des charges et évalué l'analyse de risques du produit. J'ai établi le diagramme de Gantt, réparti les rôles et participé à la gestion du budget. Enfin, j'ai contribué à la conception, à la construction et l'assemblage du prototype puis participé à la réalisation des tests de validation du produit.",
           en: "As part of a 5-member team, I participated in defining the project scope, conducting market research, and developing the product concept. I drafted the requirements and made the risks analysis. I created the Gantt chart, defined role assignments, and managed the budget. Finally, I contributed to the design, construction, and assembly of the prototype and conducted product validation tests.",
         },
       },
@@ -142,14 +142,14 @@ const PROJECTS = [
       {
         titre: { fr: "Résultats", en: "Results" },
         texte: {
-          fr: "Projet terminé avec succès : prototype livré sous le budget. Aucune fuite d'eau detectée, récupération d'eau de douche avec un taux de 100% d'exactitude de tri entre eau grise et eau savoneuse. Dans des conditions d'usage typiques, cela représente environ 22 L d'eau réutilisée par personne et par jour pour une douche, soit environ 50 % des besoins de chasse d'eau.",
+          fr: "Projet terminé avec succès : le prototype prototype livré dans les temps et sous le budget. Aucune fuite d'eau detectée, récupération d'eau de douche avec un taux de 100% d'exactitude de tri entre eau grise et eau savoneuse. Dans des conditions d'usage typiques, cela représente environ 22 L d'eau réutilisée par personne et par jour pour une douche, soit environ 50 % des besoins de chasse d'eau.",
           en: "Project successfully completed: prototype delivered under budget. No water leaks detected; shower water recovery system achieves 100% accuracy in distinguishing between greywater and soapy water. Under typical usage conditions, this translates to approximately 22 liters of water reused per person per day, enough to cover about 50% of the water required for toilet flushing.",
         },
       },
       {
         titre: { fr: "Bilan", en: "Takeaways" },
         texte: {
-          fr: "Ce projet extrêmement enrichissant sur plusieurs niveau : c'était un jeu de « start up simulation », il y avait une sensation de compétition avec d'autres groupes aux problématiques similaires, et ce projet a permis des découvertes et expérimentations de beaucoup d'aspect de l'industrie (hard deadlines, Concept of Operation, Critical Design Review, rush de fin). Une telle expérience a été réalisé à grande échelle pour un coiurs de l'EPFL car le projet s'effectuait sur tout le semestre et valait 10 ECTS. J'ai pu développer mes compétences en gestion de projet, conception de systèmes et prototypage, ainsi que ma capacité à travailler en équipe et à communiquer efficacement.",
+          fr: "Ce projet a été extrêmement enrichissant sur plusieurs niveau : c'était un jeu de « start up simulation », il y avait une sensation de compétition avec d'autres groupes aux problématiques similaires, et ce projet a permis des découvertes et expérimentations de beaucoup d'aspect de l'industrie (hard deadlines, Concept of Operation, Critical Design Review, rush de fin). Une telle expérience a été réalisé à grande échelle pour un cours de l'EPFL car le projet s'effectuait sur tout le semestre et valait 10 ECTS. J'ai pu développer mes compétences en gestion de projet, conception de systèmes et prototypage, ainsi que ma capacité à travailler en équipe et à communiquer efficacement.",
           en: "This project was extremely enriching on several levels: it functioned as a « start up simulation », complete with a sense of competition against other groups tackling similar challenges. It offered the opportunity to explore and experiment with many facets of the industry, such as strict deadlines, Concepts of Operations (ConOps), Critical Design Reviews (CDR), and the intense final rush to completion. As an EPFL course, this experience was conducted on a large scale, spanning the entire semester and carrying a value of 10 ECTS credits. Through it, I was able to develop my skills in project management, systems design, and prototyping, as well as my ability to work effectively within a team and communicate with others.",
         },
       },

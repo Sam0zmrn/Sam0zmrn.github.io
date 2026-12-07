@@ -90,7 +90,7 @@ const SITE = {
           periode: { fr: "02/2026 – Présent", en: "02/2026 – Present" },
           titre: { fr: "TA, Product Design & Systems Engineering", en: "TA, Product Design & Systems Engineering" },
           texte: {
-            fr: "Cours de Master à l'EPFL, cette fois comme coach pour un nouveau groupe avec un nouveau projet. Accompagnement des étudiants dans leur projet de conception, prototypage et tests, en les guidant tout en rapportant régulièrement leur avancée aux professeurs. Membre du jury pour les diverses présentations notées au cours du semestre.",
+            fr: "Cours de Master à l'EPFL, suivi du même groupe d'étudiants tout au long du semestre pour un seul et même projet. Accompagnement des étudiants dans leur projet de conception, prototypage et tests, en les guidant tout en rapportant régulièrement leur avancée aux professeurs. Membre du jury pour les diverses présentations notées au cours du semestre.",
             en: "Master’s-level course at EPFL, this time serving as a coach for a new group with a new project. I supported the students throughout their design, prototyping, and testing process, providing guidance while regularly reporting their progress to the professors. Member of the jury for the various graded presentations throughout the semester.",
           },
         },
@@ -118,7 +118,7 @@ const SITE = {
         { titre: { fr: "Conception", en: "Design" }, texte: { fr: "CAO sur Fusion 360", en: "CAD in Fusion 360" } },
         { titre: { fr: "Fabrication", en: "Fabrication" }, texte: { fr: "Impression 3D, travail du bois, découpe laser, usinage, fabrication en salle grise, soudure", en: "3D printing, woodworking, laser cutting, machining, cleanroom fabrication, soldering" } },
         { titre: { fr: "Test et analyse", en: "Testing and analysis" }, texte: { fr: "Tests paramétriques, analyse de données, comparaison quantitative de performances", en: "Parametric testing, data analysis, quantitative performance comparison" } },
-        { titre: { fr: "Programmation", en: "Programming" }, texte: { fr: "Développement d'applications Android, analyse de données. [langages à compléter]", en: "Android app development, data analysis. [languages to complete]" } },
+        { titre: { fr: "Programmation", en: "Programming" }, texte: { fr: "Développement d'applications Android, analyse de données. Langages : C, C++, Python, Matlab", en: "Android app development, data analysis. Languages: C, C++, Python, Matlab" } },
         { titre: { fr: "Gestion de projet", en: "Project management" }, texte: { fr: "Cahier des charges, diagramme de Gantt, répartition des rôles, gestion du budget", en: "Specifications, Gantt chart, role distribution, budget management" } },
       ],
     },
