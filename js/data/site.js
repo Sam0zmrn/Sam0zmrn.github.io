@@ -72,33 +72,33 @@ const SITE = {
     portrait: "assets/images/a-propos.png",
     legendePortrait: { fr: "Portrait ou photo de travail", en: "Portrait or work photo" },
     intro: {
-      fr: "Étudiant en dernière année de master en microtechnique à l'EPFL, avec une mineure en humanités digitales. Je recherche un stage de master de 6 mois, thèse intégrée, en mécatronique ou medtech.",
-      en: "Final-year Master's student in Microengineering at EPFL, with a minor in Digital Humanities. I am looking for a 6-month Master's internship, thesis included, in mechatronics or medtech R&D team.",
+      fr: "Étudiant en dernière année de master en microtechnique à l'EPFL, avec une mineure en humanités digitales. Je recherche un stage de master de 6 mois, en mécatronique ou medtech.",
+      en: "Final-year Master's student in Microengineering at EPFL, with a minor in Digital Humanities. I am looking for a 6-month Master's internship, in mechatronics or medtech R&D team.",
     },
     perso: {
-      fr: "Étudiant en master de micro-ingénierie, avec une mineure en humanités digitales axée sur l’analyse de données, je développe un profil polyvalent à la croisée de l’ingénierie et des données. Agile et orienté vers la recherche de solutions, j’aime analyser des systèmes complexes pour proposer des réponses efficaces. Doté d’un esprit analytique et soucieux du détail, je mêle pensée critique et résolution structurée de problèmes, tout en faisant preuve d’une grande adaptabilité et d’autonomie. Je recherche un environnement stimulant qui favorise l’innovation et l’apprentissage continu.",
+      fr: "Étudiant en master de microtechnique, avec une mineure en humanités digitales axée sur l’analyse de données, je développe un profil polyvalent à la croisée de l’ingénierie et des données. Agile et orienté vers la recherche de solutions, j’aime analyser des systèmes complexes pour proposer des réponses efficaces. Doté d’un esprit analytique et soucieux du détail, je mêle pensée critique et résolution structurée de problèmes, tout en faisant preuve d'une grande adaptabilité et d'autonomie. Je recherche un environnement stimulant qui favorise l'innovation et l'apprentissage continu.",
       en: "MSc student in Microengineering, with a minor in Digital Humanities oriented Data Analysis, developing a versatile profile at the intersection of engineering and data. Agile and solution-oriented, I enjoy analysing complex systems to deliver effective solutions. Detail-oriented and analytical, I combine critical thinking and structured problem solving with strong adaptability and autonomy. I am seeking a stimulating environment hat fosters innovation and continuous learning.",
     },
     enseignement: {
       titre: { fr: "Enseignement et mentorat", en: "Teaching and mentoring" },
       lead: {
-        fr: "Depuis 2020, je donne des cours particuliers à des élèves du secondaire (de la 9ème à la 11ème) et du gymnase. Je les suis tout au long de leurs années scolaires, au minimum 1 fois par semaine pour chaque étudiant. En fonction de leurs besoins, je leur explique les concepts du cours, les aide à faire leurs exercices et en créé de nouveaux si nécessaire. Le but des cours de répétitions est de redonner confiance aux élèves en leur donnant des clefs leurs montrant qu'ils sont capables de réussir seuls. Parvenir à leur faire rattraper leur lacunes et difficultés pour qu'ils remontent leur niveau général fait également parti de mes missions.",
+        fr: "Depuis 2020, je donne des cours particuliers à des élèves du secondaire (de la 9e à la 11e) et du gymnase. Je les accompagne tout au long de leurs années scolaires, au moins une fois par semaine pour chaque élève. En fonction de leurs besoins, je leur explique les concepts du cours, je les aide à faire leurs exercices et j'en crée de nouveaux si nécessaire. Le but de ces cours de répétition est de redonner confiance aux élèves en leur montrant qu’ils sont capables de réussir seuls. Leur faire rattraper leurs lacunes et leurs difficultés, pour qu'ils relèvent leur niveau général, fait également partie de mes missions.",
         en: "Since 2020, I am giving private teaching lessons to students (from 14 to 18 years old). I work with them throughout their academic journey, meeting with each one at least once a week. Depending on their needs, I explain course concepts, provide assistance with exercises, and create new practice material when necessary. The goal of these tutoring sessions is to restore students' self-confidence by equipping them with the tools to succeed on their own, while also helping them address any gaps in their knowledge or specific difficulties, ultimately raising their overall academic level.",
       },
       cartes: [
         {
           periode: { fr: "02/2026 – Présent", en: "02/2026 – Present" },
-          titre: { fr: "TA, Product Design & Systems Engineering", en: "TA, Product Design & Systems Engineering" },
+          titre: { fr: "Assistant, Product Design & Systems Engineering", en: "Teaching Assistant, Product Design & Systems Engineering" },
           texte: {
-            fr: "Cours de Master à l'EPFL, suivi du même groupe d'étudiants tout au long du semestre pour un seul et même projet. Accompagnement des étudiants dans leur projet de conception, prototypage et tests, en les guidant tout en rapportant régulièrement leur avancée aux professeurs. Membre du jury pour les diverses présentations notées au cours du semestre.",
-            en: "Master’s-level course at EPFL, this time serving as a coach for a new group with a new project. I supported the students throughout their design, prototyping, and testing process, providing guidance while regularly reporting their progress to the professors. Member of the jury for the various graded presentations throughout the semester.",
+            fr: "Cours de Master à l'EPFL. Accompagnement du même groupe d'étudiants tout au long du semestre pour un seul et même projet. Accompagnement des étudiants dans leur projet de conception, prototypage et tests, en les guidant tout en rapportant régulièrement leur avancée aux professeurs. Membre du jury pour les diverses présentations notées au cours du semestre.",
+            en: "Master’s-level course at EPFL, serving as a coach for a group with a project of their own. I supported the students throughout their design, prototyping, and testing process, providing guidance while regularly reporting their progress to the professors. Member of the jury for the various graded presentations throughout the semester.",
           },
         },
         {
           periode: { fr: "02/2026 – 06/2026", en: "02/2026 – 06/2026" },
           titre: { fr: "TA, Manufacturing Technologies", en: "TA, Manufacturing Technologies" },
           texte: {
-            fr: "Cours de Bachelor : explication des concepts, aide aux exercices. Suivi du projet des étudiants : conseil, aide et partage des mes expériences pour mieux les aiguiller. Essais mécaniques sur échantillons pour identifier des matériaux inconnus.",
+            fr: "Cours de Bachelor. Explication des concepts, aide aux exercices. Suivi du projet des étudiants : conseil, aide et partage de mes expériences pour mieux les aiguiller. Essais mécaniques sur échantillons pour identifier des matériaux inconnus.",
             en: "Bachelor course: explaining concepts, helping with exercises. Student's project monitoring : advising, helping, and sharing of my experiences to better guide them. Running mechanical tests on samples so students can identify unknown materials.",
           },
         },
@@ -106,7 +106,7 @@ const SITE = {
           periode: { fr: "2020 – Présent", en: "2020 – Present" },
           titre: { fr: "Cours particuliers", en: "Private tutoring" },
           texte: {
-            fr: "Cours de physique et mathématiques, en présentiel et à distance pour des étudiants en classe de 9ème jusqu'à fin du gymnase.",
+            fr: "Cours de physique et de mathématiques, en présentiel et à distance pour des étudiants en classe de 9ème jusqu'à la fin du gymnase.",
             en: "Physics and mathematics classes, in person and remote for students from 14 to 18 years old.",
           },
         },
@@ -243,7 +243,7 @@ const SITE = {
       en: "Feel free to get in touch about a 6-month Master's internship in industry, in mechatronics or medtech, or to discuss a design, prototyping or R&D project.",
     },
     champs: [
-      { label: { fr: "Email", en: "Email" }, valeur: "samuel.aj.zimmermann@gmail.com", prefixe: "mailto:" },
+      { label: { fr: "Email", en: "Email" }, valeur: "samuel.zimmermann@epfl.ch", prefixe: "mailto:" },
       { label: { fr: "Téléphone", en: "Phone" }, valeur: "+33 7 82 72 26 43", prefixe: "tel:" },
       { label: { fr: "LinkedIn", en: "LinkedIn" }, valeur: "https://www.linkedin.com/in/samuel-zimmermann-05a933278/", prefixe: "", externe: true },
     ],

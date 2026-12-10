@@ -107,7 +107,7 @@ const PROJECTS = [
       "assets/images/aquabend/PDSE-backplate.png",
     ],
     reperes: {
-      cadre: { fr: "Cours et projet Product Design & Systems Engineering, EPFL", en: "Product Design & Systems Engineering course and project, EPFL" },
+      cadre: { fr: "Cours et projet Products Design & Systems Engineering, EPFL", en: "Product Design & Systems Engineering course and project, EPFL" },
       role: { fr: "Gestion de projet, conception de systèmes, implémentation et prototypage", en: "Project management, system design and prototyping" },
       outils: { fr: "Fusion 360, impression 3D, travail du bois, découpe laser", en: "Fusion 360, 3D printing, woodworking, laser cutting" },
       resultat: { fr: "Prototype 100% fonctionnel avec un taux d'erreur de 0% dans le système - Jusqu'à 60 % de l'eau de douche récupérée", en: "Up to 60% of shower water recovered" },
@@ -116,21 +116,21 @@ const PROJECTS = [
       {
         titre: { fr: "Contexte et problème", en: "Context and challenge" },
         texte: {
-          fr: "Ce projet intervient dans la cadre du cours Products Design & Systems Engineering. Le but de ce cours est de définir une problématique, d'y concevoir une solution microtechnique répondant aux besoins de différents stakeholders puis d'en fabriquer le prototype avec une contrainte de budget de 500.-. Notre projet répond au gaspillage d'eau domestique grâce à un système de récupération des eaux grises. Il comprend une analyse de marché, la définition des besoins des utilisateurs et une évaluation de la faisabilité d'un produit domestique durable.",
+          fr: "Ce projet intervient dans le cadre du cours Products Design & Systems Engineering. Le but de ce cours est de définir une problématique, de concevoir une solution microtechnique répondant aux besoins de différents stakeholders puis d'en fabriquer le prototype avec une contrainte de budget de 500 CHF. Notre projet répond au problème du gaspillage d'eau domestique grâce à un système de récupération des eaux grises. Il comprend une analyse de marché, la définition des besoins des utilisateurs et une évaluation de la faisabilité d'un produit domestique durable.",
           en: "This project is part of the Product Design & Systems Engineering course. The goal of the course is to define a problem, design a micro-technical solution that meets the needs of various stakeholders and the market, and manufacture a prototype within a budget of CHF500. Our project addresses domestic water waste through a greywater recovery system. It includes a market analysis, a definition of user needs, and a feasibility assessment for a sustainable household product.",
         },
       },
       {
         titre: { fr: "Ma contribution", en: "My contribution" },
         texte: {
-          fr: "Au sein d'une équipe de 5 personnes, j'ai participé au choix de la problématique, à l'étude du marché et ai participé à la création de l'idée du produit. J'ai rédigé le cahier des charges et évalué l'analyse de risques du produit. J'ai établi le diagramme de Gantt, réparti les rôles et participé à la gestion du budget. Enfin, j'ai contribué à la conception, à la construction et l'assemblage du prototype puis participé à la réalisation des tests de validation du produit.",
+          fr: "Au sein d'une équipe de 5 personnes, j'ai été impliqué dans le choix de la problématique, à l'étude du marché et ai participé à la définition du concept du produit. J'ai rédigé le cahier des charges et réalisé l'analyse de risques du produit. J'ai établi le diagramme de Gantt, réparti les rôles et participé à la gestion du budget. Enfin, j'ai contribué à la conception, à la construction et à l'assemblage du prototype puis ai participé à la réalisation des tests de validation du produit.",
           en: "As part of a 5-member team, I participated in defining the project scope, conducting market research, and developing the product concept. I drafted the requirements and made the risks analysis. I created the Gantt chart, defined role assignments, and managed the budget. Finally, I contributed to the design, construction, and assembly of the prototype and conducted product validation tests.",
         },
       },
       {
         titre: { fr: "Démarche", en: "Approach" },
         texte: {
-          fr: "Le projet s'est déroulé en 4 étapes : choisir une problématique, développer une idée de produit viable dans le marché actuel, la concevoir puis créer un prototype. Le prototype fonctionnel a été conçu sur Fusion 360, puis fabriqué grâce au travail du bois, par impression 3D, et découpe laser, connexion électrotechnique et assemblage de matériels sous une contrainte stricte de 500.- de budget. Les principaux défis étaient l'étanchéité et le réglage des paramètres pour atteindre un taux de réussite maximal.",
+          fr: "Le projet s'est déroulé en 4 étapes : choisir une problématique, développer une idée de produit viable sur le marché actuel, la concevoir puis créer un prototype. Le prototype fonctionnel a été conçu sur Fusion 360, puis fabriqué grâce au travail du bois, à l'impression 3D, et à la découpe laser, au câblage électrique et à l'assemblage de composants sous une contrainte stricte de 500 CHF de budget. Les principaux défis étaient l'étanchéité et le réglage des paramètres pour atteindre un taux de réussite maximal.",
           en: "The project was strutured around four stages: selecting a problem to address, developing a product idea viable in the current market, designing the product, and creating a prototype. The functional prototype was designed using Fusion 360 and manufactured through woodworking, 3D printing, laser cutting, electrical assembly, and hardware integration, all within a strict budget of CHF500. The main challenges involved ensuring watertightness and fine-tuning parameters to achieve the highest possible success rate.",
         },
         images: [
@@ -142,14 +142,14 @@ const PROJECTS = [
       {
         titre: { fr: "Résultats", en: "Results" },
         texte: {
-          fr: "Projet terminé avec succès : le prototype prototype livré dans les temps et sous le budget. Aucune fuite d'eau detectée, récupération d'eau de douche avec un taux de 100% d'exactitude de tri entre eau grise et eau savoneuse. Dans des conditions d'usage typiques, cela représente environ 22 L d'eau réutilisée par personne et par jour pour une douche, soit environ 50 % des besoins de chasse d'eau.",
+          fr: "Projet terminé avec succès : le prototype livré dans les temps et sous le budget. Aucune fuite d'eau détectée, récupération d'eau de douche avec un taux de 100 % d'exactitude de tri entre eau claire et eau savonneuse. Dans des conditions d'usage typiques, cela représente environ 22 L d'eau réutilisée par personne et pour une douche par jour, soit environ 50 % des besoins de chasse d'eau.",
           en: "Project successfully completed: prototype delivered under budget. No water leaks detected; shower water recovery system achieves 100% accuracy in distinguishing between greywater and soapy water. Under typical usage conditions, this translates to approximately 22 liters of water reused per person per day, enough to cover about 50% of the water required for toilet flushing.",
         },
       },
       {
         titre: { fr: "Bilan", en: "Takeaways" },
         texte: {
-          fr: "Ce projet a été extrêmement enrichissant sur plusieurs niveau : c'était un jeu de « start up simulation », il y avait une sensation de compétition avec d'autres groupes aux problématiques similaires, et ce projet a permis des découvertes et expérimentations de beaucoup d'aspect de l'industrie (hard deadlines, Concept of Operation, Critical Design Review, rush de fin). Une telle expérience a été réalisé à grande échelle pour un cours de l'EPFL car le projet s'effectuait sur tout le semestre et valait 10 ECTS. J'ai pu développer mes compétences en gestion de projet, conception de systèmes et prototypage, ainsi que ma capacité à travailler en équipe et à communiquer efficacement.",
+          fr: "Ce projet a été extrêmement enrichissant sur plusieurs niveaux : c'était un jeu de « start-up simulation », il y avait une sensation de compétition avec d'autres groupes aux problématiques similaires, et ce projet a permis des découvertes et expérimentations de beaucoup d'aspects de l'industrie (hard deadlines, Concept of Operations (ConOps), Critical Design Review, rush de fin). Une telle expérience a été réalisée à grande échelle pour un cours de l'EPFL car le projet s'effectuait sur tout le semestre et valait 10 ECTS. J'ai pu développer mes compétences en gestion de projet, conception de systèmes et prototypage, ainsi que ma capacité à travailler en équipe et à communiquer efficacement.",
           en: "This project was extremely enriching on several levels: it functioned as a « start up simulation », complete with a sense of competition against other groups tackling similar challenges. It offered the opportunity to explore and experiment with many facets of the industry, such as strict deadlines, Concepts of Operations (ConOps), Critical Design Reviews (CDR), and the intense final rush to completion. As an EPFL course, this experience was conducted on a large scale, spanning the entire semester and carrying a value of 10 ECTS credits. Through it, I was able to develop my skills in project management, systems design, and prototyping, as well as my ability to work effectively within a team and communicate with others.",
         },
       },
@@ -183,21 +183,21 @@ const PROJECTS = [
       {
         titre: { fr: "Contexte et problème", en: "Context and challenge" },
         texte: {
-          fr: "Ce projet a été réalisé dans le cadre du cours Lab on apps development for tablets, smartphones and smartwatches à l’EPFL, consacré à la programmation d’applications Android et à la gestion de l’énergie au niveau système, avec pour objectif de développer des applications à faible consommation. Notre équipe (3 membres) a développé une application où plusieurs utilisateurs se lancent des duels de pas, sur une durée qu’ils définissent. Elle a été conçue pour smartphone et tablette, ainsi que pour smartwatch.",
+          fr: "Ce projet a été réalisé dans le cadre du cours Lab on apps development for tablets, smartphones and smartwatches à l’EPFL, consacré à la programmation d’applications Android et à la gestion de l’énergie au niveau système, avec pour objectif de développer des applications à faible consommation. Notre équipe de 3 étudiants a développé une application où plusieurs utilisateurs se lancent des duels de pas, sur une durée qu’ils définissent. Elle a été conçue pour smartphone et tablette, ainsi que pour smartwatch.",
           en: "This project was carried out as part of the course Lab on apps development for tablets, smartphones and smartwatches at EPFL, which covers Android application programming and system-level power management, with the aim of building low-power applications. Our team (3 membres) developed an app in which several users challenge each other to step duels over a duration they set themselves. It was designed for smartphones and tablets, as well as for smartwatches.",
         },
       },
       {
         titre: { fr: "Ma contribution", en: "My contribution" },
         texte: {
-          fr: "Au sein d'un groupe de 3, j’ai développé ces fonctionnalités : la création de profil et la connexion, l’ajout d’amis avec la liste d’amis, et l’intégration de la carte (Google Maps) avec l'affichage et la mémorisation des positions de l'utilisateur en direct.",
+          fr: "Au sein d'un groupe de 3, j'ai développé les fonctionnalités suivantes : la création de profil et la connexion, l’ajout d’amis avec la liste d’amis, et l’intégration de la carte (Google Maps) avec l'affichage et la mémorisation des positions de l'utilisateur en direct.",
           en: "Within a group of 3, I developed the following features: profile creation and login, friend management (adding friends and the friends list), and map integration (Google Maps) to display and save the user's real-time location.",
         },
       },
       {
         titre: { fr: "Démarche", en: "Approach" },
         texte: {
-          fr: "L’application suit une organisation en couches : des repositories pour l’accès aux données Firestore, des ViewModels pour la logique et des écrans pour l’affichage. Le profil collectionne les utilisateurs avec une classe de données définie, valide les données saisies, détecte une session déjà ouverte au lancement. La fonctionnalité « amis » fonctionne grâce à une lecture et modification des utilisateurs, recherche, changement de pseudo. La carte est une collection dédiée aux positions quotidiennes, écoute des mises à jour du tracé et affiche en direct les positions sur une carte Google Maps récupérée grâce à une API.",
+          fr: "L'application suit une organisation en couches : des repositories pour l'accès aux données Firestore, des ViewModels pour la logique et des écrans pour l'affichage. Le profil repose sur une collection d'utilisateurs avec une classe de données définie ; il valide les données saisies et détecte une session déjà ouverte au lancement. La partie amis permet de lire et de modifier les utilisateurs, de les rechercher et de changer de pseudo. Les positions quotidiennes sont stockées dans une collection dédiée : la carte écoute les mises à jour du tracé et affiche les positions en direct grâce à l'API Google Maps.",
           en: "The application follows a layered architecture: repositories for accessing Firestore data, ViewModels for business logic, and screens for the user interface. The profile module manages user data using a defined data class, validates user input, and detects existing sessions upon launch. The Friends feature enables users to search for others, update their own display names, and manage their friend connections. The map feature utilizes a dedicated collection for daily location data; it listens for updates to the user's path and displays these positions in real time on a Google Maps interface, integrated via an API.",
         },
         images: [
@@ -208,7 +208,7 @@ const PROJECTS = [
       {
         titre: { fr: "Résultats", en: "Results" },
         texte: {
-          fr: "L’application permet de créer un profil, de se connecter et de retrouver directement sa session à l’ouverture. Les utilisateurs peuvent chercher des amis, les ajouter, suivre leur liste en direct et changer de pseudo sans casser leurs liens, grâce à la lecture en direct de l’identifiant. Sur la carte, le tracé de toutes les positions enregistrées depuis le début de la journée s’affiche sous forme de polyligne et se met à jour en temps réel. Chaque utilisateur peut créer un duel avec n’importe lequel de ses amis et choisit combien de temps durera le duel. Son adversaire reçoit une notification et la compétition démarre dès que le duel est accepté. Celui ou celle avec le plus grand nombre de pas à la fin du temps imparti remporte le duel.",
+          fr: "L'application permet de créer un profil, de se connecter et de retrouver directement sa session à l’ouverture. Les utilisateurs peuvent chercher des amis, les ajouter, suivre leur liste en direct et changer de pseudo sans casser leurs liens, grâce à la lecture en direct de l’identifiant. Sur la carte, le tracé de toutes les positions enregistrées depuis le début de la journée s’affiche sous forme de polyligne et se met à jour en temps réel. Chaque utilisateur peut créer un duel avec n’importe lequel de ses amis et en choisit la durée. Son adversaire reçoit une notification et la compétition démarre dès que le duel est accepté. Celui ou celle qui fera le plus grand nombre de pas à la fin du temps imparti remportera le duel.",
           en: "The application allows users to create a profile, log in, and resume their session immediately upon opening the app. Users can search for and add friends, follow their activity in real time, and change their username without breaking existing connections, thanks to a system that dynamically tracks their unique identifier. On the map, the path of all locations recorded since the start of the day is displayed as a polyline, which updates in real time. Users can initiate a duel with any of their friends and specify its duration. The opponent receives a notification, and the competition begins as soon as the challenge is accepted. The person with the highest number of steps at the end of the set time wins the duel.",
         },
         /*images: [
@@ -218,7 +218,7 @@ const PROJECTS = [
       {
         titre: { fr: "Bilan", en: "Takeaways" },
         texte: {
-          fr: "Ce projet m’a permis de travailler sur plusieurs briques et me familiariser avec la création d'une application mobile Android. Une première expérience avec Firebase et l'API Google Maps m'a permis de comprendre les problématiques liées à la gestion des données en temps réel et à l'intégration de services externes.",
+          fr: "Ce projet m'a donné l'occasion de travailler sur plusieurs briques et de me familiariser avec la création d'une application mobile Android. Une première expérience avec Firebase et l'API Google Maps m'a permis de comprendre les enjeux liées à la gestion des données en temps réel et à l'intégration de services externes.",
           en: "This project allowed me to work across several layers and familiarize myself with the creation of an Android mobile application. My initial experience with Firebase and the Google Maps API gave me insight into the challenges involved in managing real-time data and integrating external services.",
         },
       },
@@ -247,35 +247,35 @@ const PROJECTS = [
       {
         titre: { fr: "Contexte et problème", en: "Context and challenge" },
         texte: {
-          fr: "Projet de groupe réalisé dans le cadre du cours Computational Social Media (DH-500, EPFL). Les fuites de données reviennent régulièrement, et une large majorité d’Américains se dit inquiète de l’usage de ses données par les entreprises et le gouvernement. Question posée pour cette étude : comment les communautés Reddit consacrées à la cybersécurité et à la vie privée réagissent-elles aux grandes fuites de données, et cette réaction évolue-t-elle d’un incident à l’autre ? Nous avons étudié quatre fuites majeures, une par année de 2023 à 2026.",
-          en: "A group project carried out as part of the Computational Social Media course (DH-500, EPFL). Data breaches occur regularly, and a large majority of Americans express concern regarding how their data is used by companies and the government. The research question for this study is: how do Reddit communities focused on cybersecurity and privacy respond to major data breaches, and does this response evolve from one incident to the next? We examined four major breaches, one for each year from 2023 to 2026.",
+          fr: "Projet de groupe réalisé dans le cadre du cours Computational Social Media. Les fuites de données reviennent régulièrement, et une large majorité d’Américains se dit inquiète de l’usage de ses données par les entreprises et le gouvernement. Question posée pour cette étude : comment les communautés Reddit consacrées à la cybersécurité et à la vie privée réagissent-elles aux grandes fuites de données, et cette réaction évolue-t-elle d’un incident à l’autre ? Nous avons étudié quatre fuites majeures, une par année de 2023 à 2026.",
+          en: "A group project carried out as part of the Computational Social Media course. Data breaches occur regularly, and a large majority of Americans express concern regarding how their data is used by companies and the government. The research question for this study is: how do Reddit communities focused on cybersecurity and privacy respond to major data breaches, and does this response evolve from one incident to the next? We examined four major breaches, one for each year from 2023 to 2026.",
         },
       },
       {
         titre: { fr: "Ma contribution", en: "My contribution" },
         texte: {
-          fr: "Au sein d'un groupe de 4, je me suis occupé d'établir la méthodologie et la pipeline. J’ai ensuite pris en charge l’analyse TF-IDF : pour chaque fuite, j’ai entraîné un vectoriseur sur le corpus correspondant et comparé les scores 1 semaine avant l’incident, pendant la semaine qui suit l'accident, puis sur les trois semaines suivantes.",
+          fr: "Au sein d'un groupe de 4, je me suis occupé de définir la méthodologie et la pipeline, puis de l'analyse TF-IDF : pour chaque fuite, j’ai entraîné un vectoriseur sur le corpus correspondant et comparé les scores sur trois périodes, soit les deux semaines précédant l'incident, la semaine suivant son annonce et les trois semaines d'après.",
           en: "As part of a four-person team, I was responsible for establishing the methodology and the pipeline. I then took charge of the TF-IDF analysis: for each leak, I trained a vectorizer on the corresponding corpus and compared the scores from the week before the incident, the week following the incident, and the three weeks thereafter.",
         },
       },
       {
         titre: { fr: "Démarche", en: "Approach" },
         texte: {
-          fr: "Deux approches menées en parallèle. En top-down, nous avons sélectionné quatre fuites majeures (T-Mobile, Change Healthcare, Aflac, Conduent) et comparé le discours sur Reddit avant (2 semaines), pendant (1 semaine) et après (3 semaines). En bottom-up, nous sommes partis des pics des mots « leak » et « breach » pour retrouver les événements correspondants. Les données (posts et commentaires de six subreddits, anonymisés) ont été analysées par statistiques générales, sentiment, TF-IDF et modélisation de sujets (LDA).",
+          fr: "Deux approches menées en parallèle. En top-down, nous avons sélectionné quatre fuites majeures (T-Mobile, Change Healthcare, Aflac, Conduent) et comparé le discours sur Reddit avant (2 semaines), pendant (1 semaine) et après (3 semaines). En bottom-up, nous sommes partis des pics de fréquences des mots « leak » et « breach » pour retrouver les événements correspondants. Les données (posts et commentaires de six subreddits, anonymisés) ont été analysées au moyen de statistiques générales, d'une analyse de sentiment, de TF-IDF et d'une modélisation de sujets (LDA).",
           en: "Two parallel approaches were employed. In a top-down approach, we selected four major data breaches (T-Mobile, Change Healthcare, Aflac, and Conduent) and compared the discourse on Reddit before (2 weeks), during (1 week), and after (3 weeks) each event. In a bottom-up approach, we identified spikes in the use of the terms « leak » and « breach » to trace them back to the corresponding events. The data (consisting of anonymized posts and comments from six subreddits) were analyzed using general statistics, sentiment analysis, TF-IDF, and topic modeling (LDA).",
         },
       },
       {
         titre: { fr: "Résultats", en: "Results" },
         texte: {
-          fr: "Les fuites ne provoquent pas de hausse mesurable de l’activité : le volume de posts reste stable dans les grands subreddits, et les variations de sentiment restent localisées dans quelques communautés de niche. En TF-IDF, seule la fuite T-Mobile fait émerger un vocabulaire propre, qui évolue vers la protection (« help », « protect », « secure »). Pour les trois autres, le discours est noyé par des événements extérieurs, comme CrowdStrike ou la vérification d’âge sur Discord, ou aucun terme spécifique n’apparaît. Les communautés réagissent donc davantage aux débats politiques qu’aux fuites elles-mêmes.",
+          fr: "Les fuites ne provoquent pas de hausse mesurable de l’activité : le volume de posts reste stable dans les grands subreddits, et les variations de sentiment restent localisées dans quelques communautés de niche. En TF-IDF, seule la fuite T-Mobile fait émerger un vocabulaire propre, qui évolue vers la protection (« help », « protect », « secure »). Pour les trois autres, soit le discours est noyé par des événements extérieurs, comme CrowdStrike ou la vérification d'âge sur Discord, soit aucun terme spécifique n'apparaît. Les communautés semblent donc davantage réagir aux débats politiques qu'aux fuites elles-mêmes.",
           en: "The leaks do not trigger any measurable surge in activity: the volume of posts remains stable across major subreddits, and shifts in sentiment stay confined to a few niche communities. In terms of TF-IDF analysis, only the T-Mobile leak gives rise to a distinct vocabulary, one that gravitates toward protection-related terms (e.g., « help », « protect », « secure »). For the other three cases, the discourse is either drowned out by external events, such as the CrowdStrike incident or age-verification policies on Discord, or simply lacks any specific, recurring terminology. Consequently, these communities respond more to political debates than to the leaks themselves.",
         },
       },
       {
         titre: { fr: "Bilan", en: "Takeaways" },
         texte: {
-          fr: "Ce projet montre que Reddit offre une vision partielle de la réaction du public aux cyberattaques, davantage guidée par l’actualité politique que par les fuites elles-mêmes. Il m’a permis de mettre en pratique l’analyse de texte (TF-IDF) sur un vrai corpus, et d’en mesurer les limites : jargon, ironie, et petits subreddits au vocabulaire trop pauvre pour être exploitables. Avec seulement quatre incidents, les résultats manquent de puissance statistique, d’où des pistes d’amélioration : varier la taille des fenêtres temporelles et ajouter des périodes de contrôle.",
+          fr: "Ce projet montre que Reddit offre une vision partielle de la réaction du public aux cyberattaques, davantage guidée par l'actualité politique que par les fuites de données elles-mêmes. Il m'a permis de mettre en pratique l'analyse de texte (TF-IDF) sur un vrai corpus, et d'en mesurer les limites : jargon, ironie et petits subreddits dont le vocabulaire trop pauvre pour être exploité. Avec seulement quatre incidents, les résultats manquent de puissance statistique, d'où des pistes d'amélioration : varier la taille des fenêtres temporelles et ajouter des périodes de contrôle.",
           en: "This project demonstrates that Reddit offers a partial view of the public reaction to cyberattacks, one driven more by political current events than by the leaks themselves. It provided an opportunity to apply text analysis (TF-IDF) to a real-world corpus and to gauge its limitations, such as the challenges posed by jargon, irony, and smaller subreddits with vocabularies too limited for meaningful analysis. Given that the study covers only four incidents, the results lack statistical power; potential improvements include varying the duration of the time windows and incorporating control periods.",
         },
       },
