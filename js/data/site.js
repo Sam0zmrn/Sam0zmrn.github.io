@@ -56,8 +56,8 @@ const SITE = {
       en: "Master's in Microengineering · EPFL",
     },
     intro: {
-      fr: "Étudiant en dernière année de master en microtechnique à l'EPFL. Je conçois, fabrique et teste des systèmes, de la microfabrication en salle blanche au prototype fonctionnel. Je recherche un stage de master de 6 mois en industrie, dans une équipe R&D, en mécatronique ou medtech, à partir de juillet ou septembre 2027.",
-      en: "Final-year Master's student in Microengineering at EPFL. I design, build and test systems, from cleanroom microfabrication to functional prototypes. I am looking for a 6-month Master's internship in industry, within an R&D team, in mechatronics or medtech, starting in July or September 2027.",
+      fr: "Étudiant en dernière année de master en microtechnique à l'EPFL. Je conçois, fabrique et teste des systèmes, de la microfabrication en salle blanche au prototype fonctionnel. Je recherche un projet de semestre pour le semestre de printemps 2027.",
+      en: "Final-year Master's student in Microengineering at EPFL. I design, build and test systems, from cleanroom microfabrication to functional prototypes. I am looking for a semester project during spring spring semester of 2027.",
     },
     boutons: [
       { href: "projets.html",  principal: true, label: { fr: "Voir mes projets", en: "View my projects" } },
@@ -72,8 +72,8 @@ const SITE = {
     portrait: "assets/images/a-propos.png",
     legendePortrait: { fr: "Portrait ou photo de travail", en: "Portrait or work photo" },
     intro: {
-      fr: "Étudiant en dernière année de master en microtechnique à l'EPFL, avec une mineure en humanités digitales. Je recherche un stage de master de 6 mois, en mécatronique ou medtech.",
-      en: "Final-year Master's student in Microengineering at EPFL, with a minor in Digital Humanities. I am looking for a 6-month Master's internship, in mechatronics or medtech R&D team.",
+      fr: "Étudiant en dernière année de master en microtechnique à l'EPFL, avec une mineure en humanités digitales. Je recherche un projet de semestre, en mécatronique ou medtech.",
+      en: "Final-year Master's student in Microengineering at EPFL, with a minor in Digital Humanities. I am looking for a semester project, in mechatronics or medtech R&D team.",
     },
     perso: {
       fr: "Étudiant en master de microtechnique, avec une mineure en humanités digitales axée sur l’analyse de données, je développe un profil polyvalent à la croisée de l’ingénierie et des données. Agile et orienté vers la recherche de solutions, j’aime analyser des systèmes complexes pour proposer des réponses efficaces. Doté d’un esprit analytique et soucieux du détail, je mêle pensée critique et résolution structurée de problèmes, tout en faisant preuve d'une grande adaptabilité et d'autonomie. Je recherche un environnement stimulant qui favorise l'innovation et l'apprentissage continu.",
@@ -239,8 +239,8 @@ const SITE = {
   // Page Contact. Remplacer les valeurs entre crochets par les vraies.
   contact: {
     message: {
-      fr: "N'hésitez pas à me contacter pour un stage de master de 6 mois en industrie, en mécatronique ou medtech, ou pour échanger sur un projet de conception, de prototypage ou de R&D.",
-      en: "Feel free to get in touch about a 6-month Master's internship in industry, in mechatronics or medtech, or to discuss a design, prototyping or R&D project.",
+      fr: "N'hésitez pas à me contacter pour un projet de semestre, en mécatronique ou medtech, ou pour échanger sur un projet de conception, de prototypage ou de R&D.",
+      en: "Feel free to get in touch about semester project, in mechatronics or medtech, or to discuss a design, prototyping or R&D project.",
     },
     champs: [
       { label: { fr: "Email", en: "Email" }, valeur: "samuel.zimmermann@epfl.ch", prefixe: "mailto:" },
